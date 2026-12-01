@@ -313,6 +313,16 @@
       "documentation_url": "https://wordpress.org/plugins/daggerhart-openid-connect-generic/"
     },
     {
+      "name": "Apache NiFi",
+      "category": "Data integration",
+      "project_url": "https://nifi.apache.org/",
+      "github_url": "https://github.com/apache/nifi",
+      "logo_url": "https://nifi.apache.org/images/apache-nifi-drop-logo.svg",
+      "license": "Apache-2.0",
+      "description": "A self-hosted dataflow platform with built-in OpenID Connect login. Administrators configure the identity provider in nifi.properties.",
+      "documentation_url": "https://nifi.apache.org/nifi-docs/administration-guide.html#openid_connect"
+    },
+    {
       "name": "Apache Airflow",
       "category": "Generic automation",
       "project_url": "https://airflow.apache.org/",
