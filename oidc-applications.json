@@ -1331,6 +1331,16 @@
       "license": "MIT",
       "description": "A self-hosted, open-source note-taking app (alternative to Notion, Obsidian, or Evernote) with built-in OpenID Connect login (authorization code + PKCE), auto-provisioning, group-based access control, and an optional SSO-only mode.",
       "documentation_url": "https://github.com/timothepoznanski/poznote#oidc"
+    },
+    {
+      "name": "Fluxer",
+      "category": "Team chat",
+      "project_url": "https://fluxer.com/",
+      "github_url": "https://github.com/fluxerapp/fluxer",
+      "logo_url": "https://raw.githubusercontent.com/fluxerapp/fluxer/main/fluxer_static/marketing/branding/logo-color.svg",
+      "license": "AGPL-3.0",
+      "description": "A free and open source chat app for friends and communities, with voice and video calls and screen sharing, with built-in OpenID Connect login (authorization code + PKCE), auto-provisioning, group-based access control, and an optional SSO-only mode.",
+      "documentation_url": "https://docs.fluxer.com/operator/sign-in/#single-sign-on"
     }
   ]
 }
